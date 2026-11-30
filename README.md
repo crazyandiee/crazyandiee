@@ -110,7 +110,7 @@ I build end-to-end data pipelines, statistical models, and analytical frameworks
 
 ## 🏆 Certifications
 - 🎓 **BBA in Data Science & Artificial Intelligence** — Woxsen University, 2025 (CGPA: 3.30/4.00 | Final Year: 3.68/4.00)
-- 📜 **ECBA — Entry Certificate in Business Analysis (IIBA)** — In Progress, May 2026
+- 📜 **ECBA — Entry Certificate in Business Analysis (IIBA)** — July 2026
 - 📜 **Data Analytics and Visualization Job Simulation** — [Accenture North America](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Accenture%20North%20America/hzmoNKtzvAzXsEqx8_Accenture%20North%20America_TXqWur3qQsgcuaKQq_1719246538271_completion_certificate.pdf)
 - 📜 **Data Analytics for Lean Six Sigma** — [University of Amsterdam](https://www.coursera.org/account/accomplishments/verify/6YEN2C18ZKZN)
 
